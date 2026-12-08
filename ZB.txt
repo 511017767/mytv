@@ -594,7 +594,7 @@ CETV4,http://39.134.52.153/huaweicdn.hb.chinamobile.com/PLTV/88888888/224/322122
 沈阳新闻综合,http://hwottcdn.ln.chinamobile.com/PLTV/11/224/3221227584/index.m3u8
 沈阳新闻综合,http://zteottcdn.ln.chinamobile.com/PLTV/11/224/3221227563/index.m3u8?servicetype=1
 沈阳新闻综合,http://zteottcdn.ln.chinamobile.com/PLTV/11/224/3221227584/index.m3u8?servicetype=1
-阜新新闻综合,http://hwottcdn.ln.chinamobile.com/PLTV/11/224/3221227717/index.m3u8
+阜新综合,http://hwottcdn.ln.chinamobile.com/PLTV/11/224/3221227717/index.m3u8
 阜新教育,http://hwottcdn.ln.chinamobile.com/PLTV/11/224/3221227662/index.m3u8
 盘锦新闻综合,http://hwottcdn.ln.chinamobile.com/PLTV/11/224/3221227751/index.m3u8
 盘锦都市,http://hwottcdn.ln.chinamobile.com/PLTV/11/224/3221227659/index.m3u8
@@ -634,15 +634,19 @@ CHC影迷电影,http://zteottcdn.ln.chinamobile.com/PLTV/11/224/3221227635/index
 家庭理财,http://hwottcdn.ln.chinamobile.com/PLTV/11/224/3221227596/index.m3u8
 家有购物,http://hwottcdn.ln.chinamobile.com/PLTV/11/224/3221227703/index.m3u8
 
-晴彩咪视界,#genre#
+睛彩咪视界,#genre#
+睛彩广场舞,http://hwottcdn.ln.chinamobile.com/PLTV/11/224/3221227423/index.m3u8
 睛彩广场舞,http://hwottcdn.ln.chinamobile.com/PLTV/11/224/3221227590/index.m3u8
 睛彩广场舞,http://zteottcdn.ln.chinamobile.com/PLTV/11/224/3221227590/index.m3u8?servicetype=1
+睛彩竞技,http://hwottcdn.ln.chinamobile.com/PLTV/11/224/3221227417/index.m3u8
 睛彩竞技,http://hwottcdn.ln.chinamobile.com/PLTV/11/224/3221227670/index.m3u8
 睛彩竞技,http://zteottcdn.ln.chinamobile.com/PLTV/11/224/3221227670/index.m3u8?servicetype=1
+睛彩篮球,http://hwottcdn.ln.chinamobile.com/PLTV/11/224/3221227478/index.m3u8
 睛彩篮球,http://hwottcdn.ln.chinamobile.com/PLTV/11/224/3221227673/index.m3u8
 睛彩篮球,http://zteottcdn.ln.chinamobile.com/PLTV/11/224/3221227673/index.m3u8?servicetype=1
 睛彩青少,http://hwottcdn.ln.chinamobile.com/PLTV/11/224/3221227587/index.m3u8
-睛彩中原,http://zteottcdn.ln.chinamobile.com/PLTV/11/224/3221227587/index.m3u8?servicetype=1
+睛彩青少,http://hwottcdn.ln.chinamobile.com/PLTV/11/224/3221227420/index.m3u8
+睛彩青少,http://zteottcdn.ln.chinamobile.com/PLTV/11/224/3221227587/index.m3u8?servicetype=1
 咪视界01,http://hwottcdn.ln.chinamobile.com/PLTV/11/224/3221227439/index.m3u8
 咪视界02,http://hwottcdn.ln.chinamobile.com/PLTV/11/224/3221227409/index.m3u8
 咪视界03,http://hwottcdn.ln.chinamobile.com/PLTV/11/224/3221227323/index.m3u8
@@ -685,9 +689,9 @@ mursor.ottiptv.cc
 龙视爱笑会议室,http://mursor.ottiptv.cc/douyu/9375430
 龙视本山快乐营，http://mursor.ottiptv.cc/douyu/9374865
 龙视开心麻花街,http://mursor.ottiptv.cc/douyu/9374862
+龙视欢乐英雄转,https://mursor.ottiptv.cc/douyu/9374836
 
 巩汉林春晚小品合集,https://mursor.ottiptv.cc/yy/1354889035
-蔡明春晚小品,https://mursor.ottiptv.cc/yy/1354936177
 贾玲春晚小品,https://mursor.ottiptv.cc/yy/1382736720
 爆笑小品大合集,https://mursor.ottiptv.cc/yy/1382736821
 本山快乐营,https://mursor.ottiptv.cc/yy/1354933529
