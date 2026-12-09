@@ -549,7 +549,6 @@ CETV4,http://39.134.52.153/huaweicdn.hb.chinamobile.com/PLTV/88888888/224/322122
 金鹰卡通,http://39.134.52.153/huaweicdn.hb.chinamobile.com/PLTV/88888888/224/3221226935/1.m3u8
 卡酷少儿,http://39.134.52.153/huaweicdn.hb.chinamobile.com/PLTV/88888888/224/3221226988/1.m3u8
 优漫卡通,http://39.134.52.153/huaweicdn.hb.chinamobile.com/PLTV/88888888/224/3221226945/1.m3u8
-先锋乒羽,http://39.134.52.153/huaweicdn.hb.chinamobile.com/PLTV/88888888/224/3221227166/1.m3u8
 
 辽宁地方,#genre#
 辽宁都市,http://hwottcdn.ln.chinamobile.com/PLTV/11/224/3221227569/index.m3u8
@@ -568,10 +567,10 @@ CETV4,http://39.134.52.153/huaweicdn.hb.chinamobile.com/PLTV/88888888/224/322122
 辽宁影视剧,http://hwottcdn.ln.chinamobile.com/PLTV/11/224/3221227652/index.m3u8
 辽宁影视剧,http://zteottcdn.ln.chinamobile.com/PLTV/11/224/3221227651/index.m3u8?servicetype=1
 辽宁影视剧,http://zteottcdn.ln.chinamobile.com/PLTV/11/224/3221227652/index.m3u8?servicetype=1
-辽宁青少,http://hwottcdn.ln.chinamobile.com/PLTV/11/224/3221227655/index.m3u8
-辽宁青少,http://hwottcdn.ln.chinamobile.com/PLTV/11/224/3221227660/index.m3u8
-辽宁青少,http://zteottcdn.ln.chinamobile.com/PLTV/11/224/3221227655/index.m3u8?servicetype=1
-辽宁青少,http://zteottcdn.ln.chinamobile.com/PLTV/11/224/3221227660/index.m3u8?servicetype=1
+辽宁教育青少,http://hwottcdn.ln.chinamobile.com/PLTV/11/224/3221227655/index.m3u8
+辽宁教育青少,http://hwottcdn.ln.chinamobile.com/PLTV/11/224/3221227660/index.m3u8
+辽宁教育青少,http://zteottcdn.ln.chinamobile.com/PLTV/11/224/3221227655/index.m3u8?servicetype=1
+辽宁教育青少,http://zteottcdn.ln.chinamobile.com/PLTV/11/224/3221227660/index.m3u8?servicetype=1
 辽宁生活,http://hwottcdn.ln.chinamobile.com/PLTV/11/224/3221227560/index.m3u8
 辽宁生活,http://hwottcdn.ln.chinamobile.com/PLTV/11/224/3221227657/index.m3u8
 辽宁生活,http://zteottcdn.ln.chinamobile.com/PLTV/11/224/3221227560/index.m3u8?servicetype=1
@@ -621,8 +620,6 @@ CHC影迷电影,http://hwottcdn.ln.chinamobile.com/PLTV/11/224/3221227635/index.
 CHC影迷电影,http://zteottcdn.ln.chinamobile.com/PLTV/11/224/3221227635/index.m3u8?servicetype=1
 快乐垂钓,http://hwottcdn.ln.chinamobile.com/PLTV/11/224/3221227632/index.m3u8
 梨园频道,http://hwottcdn.ln.chinamobile.com/PLTV/11/224/3221227721/index.m3u8
-新动漫,http://hwottcdn.ln.chinamobile.com/PLTV/11/224/3221226818/index.m3u8
-新动漫,http://hwottcdn.ln.chinamobile.com/PLTV/11/224/3221227706/index.m3u8
 国学频道,http://hwottcdn.ln.chinamobile.com/PLTV/11/224/3221227653/index.m3u8
 武术世界,http://hwottcdn.ln.chinamobile.com/PLTV/11/224/3221227708/index.m3u8
 文物宝库,http://hwottcdn.ln.chinamobile.com/PLTV/11/224/3221227718/index.m3u8
